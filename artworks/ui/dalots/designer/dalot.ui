@@ -1,0 +1,951 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>774</width>
+    <height>652</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="iconSize">
+   <size>
+    <width>32</width>
+    <height>32</height>
+   </size>
+  </property>
+  <property name="documentMode">
+   <bool>false</bool>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QWidget" name="verticalLayoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>581</width>
+      <height>511</height>
+     </rect>
+    </property>
+    <layout class="QVBoxLayout" name="layoutDessin"/>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>774</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuFichier">
+    <property name="title">
+     <string>Fichier</string>
+    </property>
+    <addaction name="actionNouveau"/>
+    <addaction name="actionOuvrir"/>
+    <addaction name="actionProjets_r_cents"/>
+    <addaction name="separator"/>
+    <addaction name="actionEnregistrer"/>
+    <addaction name="actionEnregistrer_sous"/>
+    <addaction name="actionDupliquer"/>
+    <addaction name="separator"/>
+    <addaction name="actionImprimer"/>
+    <addaction name="separator"/>
+    <addaction name="actionFermer"/>
+    <addaction name="actionFermer_tout"/>
+   </widget>
+   <widget class="QMenu" name="menuEdition">
+    <property name="title">
+     <string>Edition</string>
+    </property>
+    <addaction name="actionAnnuler"/>
+    <addaction name="actionRetablir"/>
+   </widget>
+   <widget class="QMenu" name="menuParam_tres">
+    <property name="title">
+     <string>Paramètres</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuAide">
+    <property name="title">
+     <string>Aide</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuCalcul">
+    <property name="title">
+     <string>Deformations</string>
+    </property>
+    <addaction name="actionReactions_aux_appuis"/>
+    <addaction name="actionEfforts_internes"/>
+    <addaction name="actionD_placements_et_rotations"/>
+   </widget>
+   <widget class="QMenu" name="menuDiagramme_des_efforts_internes">
+    <property name="title">
+     <string>Efforts internes</string>
+    </property>
+    <addaction name="actionDiagramme_des_moments"/>
+    <addaction name="actionDiagramme_des_efforts_tranchants"/>
+    <addaction name="actionDiagramme_des_efforts_normaux"/>
+   </widget>
+   <widget class="QMenu" name="menuChargement">
+    <property name="title">
+     <string>Chargement</string>
+    </property>
+    <addaction name="actionCharges_permanentes"/>
+    <addaction name="actionCharges_routi_res"/>
+    <addaction name="actionAjouter_une_charge_supplementaire"/>
+   </widget>
+   <addaction name="menuFichier"/>
+   <addaction name="menuEdition"/>
+   <addaction name="menuChargement"/>
+   <addaction name="menuDiagramme_des_efforts_internes"/>
+   <addaction name="menuCalcul"/>
+   <addaction name="menuParam_tres"/>
+   <addaction name="menuAide"/>
+  </widget>
+  <widget class="QToolBar" name="toolBar">
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="actionNouveau"/>
+   <addaction name="actionOuvrir"/>
+   <addaction name="actionEnregistrer"/>
+   <addaction name="separator"/>
+   <addaction name="actionDupliquer"/>
+   <addaction name="actionAnnuler"/>
+   <addaction name="actionRetablir"/>
+   <addaction name="separator"/>
+   <addaction name="actionCapture"/>
+   <addaction name="actionTheme"/>
+  </widget>
+  <widget class="QToolBar" name="toolBar_3">
+   <property name="windowTitle">
+    <string>toolBar_3</string>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">QAction, QToolButton{
+	text-align:left;
+}</string>
+   </property>
+   <property name="iconSize">
+    <size>
+     <width>20</width>
+     <height>20</height>
+    </size>
+   </property>
+   <property name="toolButtonStyle">
+    <enum>Qt::ToolButtonStyle::ToolButtonTextBesideIcon</enum>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>RightToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="actionMateriau"/>
+   <addaction name="actionVoie_port_e"/>
+   <addaction name="actionChauss_e"/>
+   <addaction name="actionTerrains"/>
+   <addaction name="actionTalus"/>
+   <addaction name="actionG_om_trie"/>
+   <addaction name="actionMurs_en_aile"/>
+   <addaction name="actionHhydraulique"/>
+   <addaction name="actionBilans"/>
+   <addaction name="actionV_rifications"/>
+   <addaction name="actionFerraillage"/>
+   <addaction name="actionTablier"/>
+   <addaction name="actionRadier"/>
+   <addaction name="actionPiedroit"/>
+  </widget>
+  <widget class="QToolBar" name="toolBar_2">
+   <property name="windowTitle">
+    <string>toolBar_2</string>
+   </property>
+   <property name="toolButtonStyle">
+    <enum>Qt::ToolButtonStyle::ToolButtonTextBesideIcon</enum>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>LeftToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="actionSch_ma_m_canique"/>
+   <addaction name="actionCharges_permanentes_2"/>
+   <addaction name="actionCharges_UDL"/>
+   <addaction name="actionCharges_TS"/>
+   <addaction name="actionDiagramme_des_efforts"/>
+   <addaction name="actionMoments_flechissants"/>
+   <addaction name="actionCharges_permanentes_3"/>
+   <addaction name="actionCharges_UDL_2"/>
+   <addaction name="actionCharges_TS_2"/>
+   <addaction name="actionComb_ELU"/>
+   <addaction name="actionComb_ELS"/>
+   <addaction name="actionEfforts_tranchants"/>
+   <addaction name="actionCharges_permanentes_4"/>
+   <addaction name="actionCharges_UDL_3"/>
+   <addaction name="actionCharges_TS_3"/>
+   <addaction name="actionComb_ELU_2"/>
+   <addaction name="actionComb_ELS_2"/>
+   <addaction name="actionEfforts_normaux"/>
+   <addaction name="actionCharges_permanentes_5"/>
+   <addaction name="actionCharges_UDL_4"/>
+   <addaction name="actionCharges_TS_4"/>
+   <addaction name="actionComb_ELU_3"/>
+   <addaction name="actionComb_ELS_3"/>
+  </widget>
+  <action name="actionNouveau">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/document--plus.png</normaloff>../../../../../../../../../assets/icons-2x/document--plus.png</iconset>
+   </property>
+   <property name="text">
+    <string>Nouveau</string>
+   </property>
+  </action>
+  <action name="actionOuvrir">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/folder-open-document.png</normaloff>../../../../../../../../../assets/icons-2x/folder-open-document.png</iconset>
+   </property>
+   <property name="text">
+    <string>Ouvrir</string>
+   </property>
+  </action>
+  <action name="actionProjets_r_cents">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/folder-horizontal.png</normaloff>../../../../../../../../../assets/icons-2x/folder-horizontal.png</iconset>
+   </property>
+   <property name="text">
+    <string>Projets récents</string>
+   </property>
+  </action>
+  <action name="actionEnregistrer">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/disk.png</normaloff>../../../../../../../../../assets/icons-2x/disk.png</iconset>
+   </property>
+   <property name="text">
+    <string>Enregistrer</string>
+   </property>
+  </action>
+  <action name="actionEnregistrer_sous">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/disk--pencil.png</normaloff>../../../../../../../../../assets/icons-2x/disk--pencil.png</iconset>
+   </property>
+   <property name="text">
+    <string>Enregistrer sous</string>
+   </property>
+  </action>
+  <action name="actionImprimer">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/printer.png</normaloff>../../../../../../../../../assets/icons-2x/printer.png</iconset>
+   </property>
+   <property name="text">
+    <string>Imprimer</string>
+   </property>
+  </action>
+  <action name="actionFermer">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/cross.png</normaloff>../../../../../../../../../assets/icons-2x/cross.png</iconset>
+   </property>
+   <property name="text">
+    <string>Fermer</string>
+   </property>
+  </action>
+  <action name="actionAnnuler">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/arrow-curve-180-left.png</normaloff>../../../../../../../../../assets/icons-2x/arrow-curve-180-left.png</iconset>
+   </property>
+   <property name="text">
+    <string>Annuler</string>
+   </property>
+  </action>
+  <action name="actionRetablir">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/arrow-curve.png</normaloff>../../../../../../../../../assets/icons-2x/arrow-curve.png</iconset>
+   </property>
+   <property name="text">
+    <string>Retablir</string>
+   </property>
+  </action>
+  <action name="actionReactions_aux_appuis">
+   <property name="text">
+    <string>Deplacements verticaux</string>
+   </property>
+  </action>
+  <action name="actionEfforts_internes">
+   <property name="text">
+    <string>Deplacements horizontaux</string>
+   </property>
+  </action>
+  <action name="actionD_placements_et_rotations">
+   <property name="text">
+    <string>Rotations aux noeuds</string>
+   </property>
+  </action>
+  <action name="actionDupliquer">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/document-copy.png</normaloff>../../../../../../../../../assets/icons-2x/document-copy.png</iconset>
+   </property>
+   <property name="text">
+    <string>Dupliquer</string>
+   </property>
+  </action>
+  <action name="actionFermer_tout">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/cross-script.png</normaloff>../../../../../../../../../assets/icons-2x/cross-script.png</iconset>
+   </property>
+   <property name="text">
+    <string>Fermer tout</string>
+   </property>
+  </action>
+  <action name="actionMateriau">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/concrete.png</normaloff>../../../../../../../../../assets/pngs-icons/concrete.png</iconset>
+   </property>
+   <property name="text">
+    <string>Matériau</string>
+   </property>
+   <property name="iconText">
+    <string>    Materiau</string>
+   </property>
+   <property name="toolTip">
+    <string>Matériau</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::TextHeuristicRole</enum>
+   </property>
+  </action>
+  <action name="actionVoie_port_e">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-biais.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-biais.png</iconset>
+   </property>
+   <property name="text">
+    <string>Voie portée</string>
+   </property>
+   <property name="iconText">
+    <string>    Voie portée</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionMurs_en_aile">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/cantiliver-mur-icon.png</normaloff>../../../../../../../../../assets/pngs-icons/cantiliver-mur-icon.png</iconset>
+   </property>
+   <property name="text">
+    <string>Murs en aile</string>
+   </property>
+   <property name="iconText">
+    <string>    Murs en aile</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionG_om_trie">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-géométrie-dalot.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-géométrie-dalot.png</iconset>
+   </property>
+   <property name="text">
+    <string>Géométrie</string>
+   </property>
+   <property name="iconText">
+    <string>    Géométrie</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionFerraillage">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-ferraillage.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-ferraillage.png</iconset>
+   </property>
+   <property name="text">
+    <string>Ferraillage</string>
+   </property>
+   <property name="iconText">
+    <string>    Ferraillage</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionV_rifications">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/document-task.png</normaloff>../../../../../../../../../assets/icons-2x/document-task.png</iconset>
+   </property>
+   <property name="text">
+    <string>Vérifications</string>
+   </property>
+   <property name="iconText">
+    <string>    Vérifications</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionTerrains">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-terrain.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-terrain.png</iconset>
+   </property>
+   <property name="text">
+    <string>Terrains</string>
+   </property>
+   <property name="iconText">
+    <string>    Terrains</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionHhydraulique">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/hydraulic-sizing-icon.png</normaloff>../../../../../../../../../assets/pngs-icons/hydraulic-sizing-icon.png</iconset>
+   </property>
+   <property name="text">
+    <string>Hydraulique</string>
+   </property>
+   <property name="iconText">
+    <string>    Hydraulique</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionTalus">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-talus.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-talus.png</iconset>
+   </property>
+   <property name="text">
+    <string>Talus</string>
+   </property>
+   <property name="iconText">
+    <string>    Talus</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionChauss_e">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/road.png</normaloff>../../../../../../../../../assets/icons-2x/road.png</iconset>
+   </property>
+   <property name="text">
+    <string>Chaussée</string>
+   </property>
+   <property name="iconText">
+    <string>   Chaussée</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionDiagramme_des_moments">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-MF.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-MF.png</iconset>
+   </property>
+   <property name="text">
+    <string>Diagramme des moments</string>
+   </property>
+  </action>
+  <action name="actionDiagramme_des_efforts_tranchants">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-ET.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-ET.png</iconset>
+   </property>
+   <property name="text">
+    <string>Diagramme des efforts tranchants</string>
+   </property>
+  </action>
+  <action name="actionDiagramme_des_efforts_normaux">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-EN.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-EN.png</iconset>
+   </property>
+   <property name="text">
+    <string>Diagramme des efforts normaux</string>
+   </property>
+  </action>
+  <action name="actionCharges_permanentes">
+   <property name="text">
+    <string>Charges permanentes</string>
+   </property>
+  </action>
+  <action name="actionCharges_routi_res">
+   <property name="text">
+    <string>Charges d'exploitation</string>
+   </property>
+  </action>
+  <action name="actionAjouter_une_charge_supplementaire">
+   <property name="text">
+    <string>Ajouter une charge supplementaire</string>
+   </property>
+  </action>
+  <action name="actionTablier">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/tablier-icon.png</normaloff>../../../../../../../../../assets/pngs-icons/tablier-icon.png</iconset>
+   </property>
+   <property name="text">
+    <string>Tablier</string>
+   </property>
+   <property name="iconText">
+    <string>   Tablier</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionRadier">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/radier-icon.png</normaloff>../../../../../../../../../assets/pngs-icons/radier-icon.png</iconset>
+   </property>
+   <property name="text">
+    <string>Radier</string>
+   </property>
+   <property name="iconText">
+    <string>   Radier</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionPiedroit">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/piedroit-icon.png</normaloff>../../../../../../../../../assets/pngs-icons/piedroit-icon.png</iconset>
+   </property>
+   <property name="text">
+    <string>Piedroit</string>
+   </property>
+   <property name="iconText">
+    <string>   Piedroit</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionBilans">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/document-text.png</normaloff>../../../../../../../../../assets/icons-2x/document-text.png</iconset>
+   </property>
+   <property name="text">
+    <string>Bilans</string>
+   </property>
+   <property name="iconText">
+    <string>   Bilans</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionSch_ma_m_canique">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-schema-mecanique-dalot.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-schema-mecanique-dalot.png</iconset>
+   </property>
+   <property name="text">
+    <string>Schéma mécanique</string>
+   </property>
+   <property name="iconText">
+    <string>   Schéma mécanique</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_permanentes_2">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-schema-mecanique-dalot-charges-permanentes.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-schema-mecanique-dalot-charges-permanentes.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges permanentes SM</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges permanentes</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_UDL">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-schema-mecanique-dalot-UDL.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-schema-mecanique-dalot-UDL.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges UDL SM</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges UDL</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_TS">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-schema-mecanique-dalot-TS.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-schema-mecanique-dalot-TS.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges TS SM</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges TS</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionDiagramme_des_efforts">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/chart-up-color.png</normaloff>../../../../../../../../../assets/icons-2x/chart-up-color.png</iconset>
+   </property>
+   <property name="text">
+    <string>Diagramme des efforts</string>
+   </property>
+   <property name="iconText">
+    <string>   Diagramme des efforts</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_permanentes_3">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-permanentes.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-permanentes.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges permanentes MF</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges permanentes</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_UDL_2">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-UDL.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-UDL.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges UDL MF</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges UDL</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_TS_2">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-TS.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-TS.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges TS MF</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges TS</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionComb_ELU">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-elu.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-elu.png</iconset>
+   </property>
+   <property name="text">
+    <string>Comb. ELU MF</string>
+   </property>
+   <property name="iconText">
+    <string>   Comb. ELU</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionComb_ELS">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-els.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-els.png</iconset>
+   </property>
+   <property name="text">
+    <string>Comb. ELS MF</string>
+   </property>
+   <property name="iconText">
+    <string>   Comb. ELS</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionMoments_flechissants">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-MF.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-MF.png</iconset>
+   </property>
+   <property name="text">
+    <string>Moments fléchissants</string>
+   </property>
+   <property name="iconText">
+    <string>   Moments fléchissants</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionEfforts_tranchants">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-ET.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-ET.png</iconset>
+   </property>
+   <property name="text">
+    <string>Efforts tranchants</string>
+   </property>
+   <property name="iconText">
+    <string>   Efforts tranchants</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_permanentes_4">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-permanentes.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-permanentes.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges permanentes ET</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous Charges permanentes</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_UDL_3">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-UDL.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-UDL.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges UDL ET</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges UDL</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_TS_3">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-TS.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-TS.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges TS ET</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges TS</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionComb_ELU_2">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-elu.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-elu.png</iconset>
+   </property>
+   <property name="text">
+    <string>Comb. ELU ET</string>
+   </property>
+   <property name="iconText">
+    <string>   Comb. ELU</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionComb_ELS_2">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-els.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-els.png</iconset>
+   </property>
+   <property name="text">
+    <string>Comb. ELS ET</string>
+   </property>
+   <property name="iconText">
+    <string>   Comb. ELS</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionEfforts_normaux">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-EN.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-EN.png</iconset>
+   </property>
+   <property name="text">
+    <string>Efforts normaux</string>
+   </property>
+   <property name="iconText">
+    <string>   Efforts normaux</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_permanentes_5">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-permanentes.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-permanentes.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges permanentes EN</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges permanentes</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_UDL_4">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-UDL.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-UDL.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges UDL EN</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges UDL</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCharges_TS_4">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-TS.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-charges-TS.png</iconset>
+   </property>
+   <property name="text">
+    <string>Charges TS EN</string>
+   </property>
+   <property name="iconText">
+    <string>   Sous charges TS</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionComb_ELU_3">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-elu.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-elu.png</iconset>
+   </property>
+   <property name="text">
+    <string>Comb. ELU EN</string>
+   </property>
+   <property name="iconText">
+    <string>   Comb. ELU</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionComb_ELS_3">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/pngs-icons/icon-els.png</normaloff>../../../../../../../../../assets/pngs-icons/icon-els.png</iconset>
+   </property>
+   <property name="text">
+    <string>Comb. ELS EN</string>
+   </property>
+   <property name="iconText">
+    <string>   Comb. ELS</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionTheme">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/picture-sunset.png</normaloff>../../../../../../../../../assets/icons-2x/picture-sunset.png</iconset>
+   </property>
+   <property name="text">
+    <string>Theme</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionCapture">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../../../../../assets/icons-2x/camera.png</normaloff>../../../../../../../../../assets/icons-2x/camera.png</iconset>
+   </property>
+   <property name="text">
+    <string>Capture</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

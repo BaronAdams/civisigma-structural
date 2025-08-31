@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>659</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="iconSize">
+   <size>
+    <width>32</width>
+    <height>32</height>
+   </size>
+  </property>
+  <property name="documentMode">
+   <bool>false</bool>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>659</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuFichier">
+    <property name="title">
+     <string>Fichier</string>
+    </property>
+    <addaction name="actionNouveau"/>
+    <addaction name="actionOuvrir"/>
+    <addaction name="actionProjets_r_cents"/>
+    <addaction name="separator"/>
+    <addaction name="actionEnregistrer"/>
+    <addaction name="actionEnregistrer_sous"/>
+    <addaction name="actionDupliquer"/>
+    <addaction name="separator"/>
+    <addaction name="actionImprimer"/>
+    <addaction name="separator"/>
+    <addaction name="actionFermer"/>
+    <addaction name="actionFermer_tout"/>
+   </widget>
+   <widget class="QMenu" name="menuEdition">
+    <property name="title">
+     <string>Edition</string>
+    </property>
+    <addaction name="actionAnnuler"/>
+    <addaction name="actionRetablir"/>
+   </widget>
+   <widget class="QMenu" name="menuParam_tres">
+    <property name="title">
+     <string>Paramètres</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuAide">
+    <property name="title">
+     <string>Aide</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuCalcul">
+    <property name="title">
+     <string>Calcul</string>
+    </property>
+    <addaction name="actionReactions_aux_appuis"/>
+    <addaction name="actionEfforts_internes"/>
+    <addaction name="actionD_placements_et_rotations"/>
+   </widget>
+   <widget class="QMenu" name="menuDiagramme_des_efforts_internes">
+    <property name="title">
+     <string>Diagramme des efforts internes</string>
+    </property>
+   </widget>
+   <addaction name="menuFichier"/>
+   <addaction name="menuEdition"/>
+   <addaction name="menuCalcul"/>
+   <addaction name="menuDiagramme_des_efforts_internes"/>
+   <addaction name="menuParam_tres"/>
+   <addaction name="menuAide"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <widget class="QToolBar" name="toolBar">
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="actionNouveau"/>
+   <addaction name="actionOuvrir"/>
+   <addaction name="actionEnregistrer"/>
+   <addaction name="separator"/>
+   <addaction name="actionDupliquer"/>
+   <addaction name="actionAnnuler"/>
+   <addaction name="actionRetablir"/>
+  </widget>
+  <widget class="QToolBar" name="toolBar_2">
+   <property name="enabled">
+    <bool>false</bool>
+   </property>
+   <property name="windowTitle">
+    <string>toolBar_2</string>
+   </property>
+   <property name="iconSize">
+    <size>
+     <width>45</width>
+     <height>27</height>
+    </size>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>LeftToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="actionAppui"/>
+   <addaction name="separator"/>
+   <addaction name="actionAjouter_une_charge"/>
+   <addaction name="separator"/>
+   <addaction name="actionAjouter_un_cas_de_charge"/>
+   <addaction name="separator"/>
+  </widget>
+  <widget class="QToolBar" name="toolBar_3">
+   <property name="windowTitle">
+    <string>toolBar_3</string>
+   </property>
+   <property name="iconSize">
+    <size>
+     <width>20</width>
+     <height>20</height>
+    </size>
+   </property>
+   <property name="toolButtonStyle">
+    <enum>Qt::ToolButtonStyle::ToolButtonTextBesideIcon</enum>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>RightToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="actionMateriau"/>
+  </widget>
+  <action name="actionNouveau">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/document--plus.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/document--plus.png</iconset>
+   </property>
+   <property name="text">
+    <string>Nouveau</string>
+   </property>
+  </action>
+  <action name="actionOuvrir">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/folder-open-document.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/folder-open-document.png</iconset>
+   </property>
+   <property name="text">
+    <string>Ouvrir</string>
+   </property>
+  </action>
+  <action name="actionProjets_r_cents">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/folder-horizontal.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/folder-horizontal.png</iconset>
+   </property>
+   <property name="text">
+    <string>Projets récents</string>
+   </property>
+  </action>
+  <action name="actionEnregistrer">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/disk.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/disk.png</iconset>
+   </property>
+   <property name="text">
+    <string>Enregistrer</string>
+   </property>
+  </action>
+  <action name="actionEnregistrer_sous">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/disk--pencil.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/disk--pencil.png</iconset>
+   </property>
+   <property name="text">
+    <string>Enregistrer sous</string>
+   </property>
+  </action>
+  <action name="actionImprimer">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/printer.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/printer.png</iconset>
+   </property>
+   <property name="text">
+    <string>Imprimer</string>
+   </property>
+  </action>
+  <action name="actionFermer">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/cross.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/cross.png</iconset>
+   </property>
+   <property name="text">
+    <string>Fermer</string>
+   </property>
+  </action>
+  <action name="actionAnnuler">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/arrow-curve-180-left.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/arrow-curve-180-left.png</iconset>
+   </property>
+   <property name="text">
+    <string>Annuler</string>
+   </property>
+  </action>
+  <action name="actionRetablir">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/arrow-curve.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/arrow-curve.png</iconset>
+   </property>
+   <property name="text">
+    <string>Retablir</string>
+   </property>
+  </action>
+  <action name="actionReactions_aux_appuis">
+   <property name="text">
+    <string>Reactions aux appuis</string>
+   </property>
+  </action>
+  <action name="actionEfforts_internes">
+   <property name="text">
+    <string>Efforts internes</string>
+   </property>
+  </action>
+  <action name="actionD_placements_et_rotations">
+   <property name="text">
+    <string>Déplacements et rotations</string>
+   </property>
+  </action>
+  <action name="actionDupliquer">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/document-copy.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/document-copy.png</iconset>
+   </property>
+   <property name="text">
+    <string>Dupliquer</string>
+   </property>
+  </action>
+  <action name="actionFermer_tout">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/cross-script.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/cross-script.png</iconset>
+   </property>
+   <property name="text">
+    <string>Fermer tout</string>
+   </property>
+  </action>
+  <action name="actionAppui">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../appui.svg</normaloff>../../../../../appui.svg</iconset>
+   </property>
+   <property name="text">
+    <string>Ajouter un appui</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionAjouter_une_charge">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../charge.svg</normaloff>../../../../../charge.svg</iconset>
+   </property>
+   <property name="text">
+    <string>Ajouter une charge</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionAjouter_un_cas_de_charge">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../cas de charge.svg</normaloff>../../../../../cas de charge.svg</iconset>
+   </property>
+   <property name="text">
+    <string>Ajouter un cas de charge</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionMateriau">
+   <property name="icon">
+    <iconset>
+     <normaloff>../../../../../fugue-2x-icons-master/icons-2x/address-book-blue.png</normaloff>../../../../../fugue-2x-icons-master/icons-2x/address-book-blue.png</iconset>
+   </property>
+   <property name="text">
+    <string>Materiau</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::TextHeuristicRole</enum>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

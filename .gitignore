@@ -1,0 +1,83 @@
+# Dossiers __pycache__ à tous les niveaux (y compris sous-dossiers)
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+
+assets/
+tests/
+pdf.py
+print.py
+script.py
+scripts.py
+rapport.pdf
+profile.prof
+# Environnements virtuels Python
+.env/
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Fichiers de compilation Python
+build/
+dist/
+downloads/
+eggs/
+.eggs/
+*.egg-info/
+*.egg
+MANIFEST
+
+
+# IDE et éditeurs
+.vscode/
+
+# Fichiers de cache
+.cache/
+.pytest_cache/
+
+# Fichiers de documentation
+docs/_build/
+
+# Fichiers de déploiement
+Dockerfile
+.dockerignore
+
+# Fichiers spécifiques à PyInstaller
+*.spec
+
+# Fichiers temporaires
+temp/
+tmp/
+
+# Fichiers de journalisation
+*.log
+logs/
+
+# Fichiers de tests unitaires
+.tox/
+.nox/
+.pytest_cache/
+
+# Fichiers de packaging Python
+*.manifest
+*.spec
+
+# Fichiers de ressources compilés (générés par pyside6-rcc)
+*_rc.py
+*.qrc
+
+# Fichiers QML compilés
+*.qmlc
+
+# Fichiers de traduction compilés
+*.mo
+
+# Fichiers de cache Qt
+*.qmlc
+
+# Fichiers de préférences utilisateur Qt
+*.ini

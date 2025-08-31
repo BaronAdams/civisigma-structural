@@ -1,0 +1,475 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>718</width>
+    <height>602</height>
+   </rect>
+  </property>
+  <property name="font">
+   <font>
+    <pointsize>9</pointsize>
+    <bold>false</bold>
+   </font>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QLabel" name="label_3">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>60</y>
+      <width>281</width>
+      <height>181</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>../../../.designer/backup/murs-de-soutenement image 3.jpg</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label">
+    <property name="geometry">
+     <rect>
+      <x>-10</x>
+      <y>230</y>
+      <width>551</width>
+      <height>271</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>images/mur_de_soutennement_mw.svg</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_4">
+    <property name="geometry">
+     <rect>
+      <x>110</x>
+      <y>10</y>
+      <width>351</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="font">
+     <font>
+      <pointsize>10</pointsize>
+      <bold>true</bold>
+     </font>
+    </property>
+    <property name="styleSheet">
+     <string notr="true">background-color: rgb(85, 255, 127);</string>
+    </property>
+    <property name="text">
+     <string>BIENVENUE SUR LE MODULE MUR DE SOUTENNEMENT</string>
+    </property>
+    <property name="alignment">
+     <set>Qt::AlignmentFlag::AlignCenter</set>
+    </property>
+   </widget>
+   <widget class="QWidget" name="horizontalLayoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>530</y>
+      <width>251</width>
+      <height>31</height>
+     </rect>
+    </property>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+     <item>
+      <widget class="QPushButton" name="pushButton_2">
+       <property name="text">
+        <string>Précedent</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton">
+       <property name="text">
+        <string>Suivant</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="pushButton_11">
+       <property name="text">
+        <string>Quitter</string>
+       </property>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+   <widget class="QLabel" name="label_2">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>50</y>
+      <width>261</width>
+      <height>181</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>murs-de-soutenement image 3.jpg</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="label_5">
+    <property name="geometry">
+     <rect>
+      <x>270</x>
+      <y>50</y>
+      <width>261</width>
+      <height>181</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap>murs-de-soutènement image1.png</pixmap>
+    </property>
+    <property name="scaledContents">
+     <bool>true</bool>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>718</width>
+     <height>22</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuFichier">
+    <property name="title">
+     <string>Fichier</string>
+    </property>
+    <addaction name="actionNouveau"/>
+    <addaction name="actionOuvrir"/>
+    <addaction name="actionEnregistrer_sous"/>
+    <addaction name="actionEnregistrer_sous_2"/>
+   </widget>
+   <widget class="QMenu" name="menuEdition">
+    <property name="title">
+     <string>Edition</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuCalcul">
+    <property name="title">
+     <string>Paramètres</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuCalcul_2">
+    <property name="title">
+     <string>Calcul</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuR_sultats">
+    <property name="title">
+     <string>Résultats</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="menuAide">
+    <property name="title">
+     <string>Aide</string>
+    </property>
+    <addaction name="action_G_om_trie"/>
+   </widget>
+   <addaction name="menuFichier"/>
+   <addaction name="menuEdition"/>
+   <addaction name="menuCalcul"/>
+   <addaction name="menuCalcul_2"/>
+   <addaction name="menuR_sultats"/>
+   <addaction name="menuAide"/>
+  </widget>
+  <widget class="QToolBar" name="barreLaterale">
+   <property name="sizePolicy">
+    <sizepolicy hsizetype="Fixed" vsizetype="Preferred">
+     <horstretch>0</horstretch>
+     <verstretch>0</verstretch>
+    </sizepolicy>
+   </property>
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <property name="iconSize">
+    <size>
+     <width>15</width>
+     <height>15</height>
+    </size>
+   </property>
+   <property name="toolButtonStyle">
+    <enum>Qt::ToolButtonStyle::ToolButtonTextBesideIcon</enum>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>RightToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+   <addaction name="action_Normes"/>
+   <addaction name="action_Mat_riaux"/>
+   <addaction name="action_G_om_trie"/>
+   <addaction name="action_Terrains"/>
+   <addaction name="actionParam_tres_tassement"/>
+   <addaction name="actionParam_tres_sismiques"/>
+   <addaction name="separator"/>
+   <addaction name="action_Bilans"/>
+   <addaction name="action_V_rifications"/>
+   <addaction name="separator"/>
+   <addaction name="actionFerraillage"/>
+   <addaction name="actionVoile"/>
+   <addaction name="actionSemelle"/>
+   <addaction name="actionContrefort"/>
+  </widget>
+  <action name="actionNouveau">
+   <property name="text">
+    <string>Nouveau</string>
+   </property>
+  </action>
+  <action name="actionOuvrir">
+   <property name="text">
+    <string>Ouvrir</string>
+   </property>
+  </action>
+  <action name="actionEnregistrer_sous">
+   <property name="text">
+    <string>Enregistrer </string>
+   </property>
+  </action>
+  <action name="actionEnregistrer_sous_2">
+   <property name="text">
+    <string>Enregistrer sous</string>
+   </property>
+  </action>
+  <action name="action_G_om_trie">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="icon">
+    <iconset>
+     <normaloff>images/mur_poids_geometrie_icon.svg</normaloff>images/mur_poids_geometrie_icon.svg</iconset>
+   </property>
+   <property name="text">
+    <string>Géométrie</string>
+   </property>
+   <property name="iconText">
+    <string>   Géométrie</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="action_Normes">
+   <property name="icon">
+    <iconset>
+     <normaloff>icons/document-text.png</normaloff>icons/document-text.png</iconset>
+   </property>
+   <property name="text">
+    <string>Normes</string>
+   </property>
+   <property name="iconText">
+    <string>   Normes</string>
+   </property>
+   <property name="toolTip">
+    <string>   Normes</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="action_Mat_riaux">
+   <property name="icon">
+    <iconset>
+     <normaloff>icons/concrete.png</normaloff>icons/concrete.png</iconset>
+   </property>
+   <property name="text">
+    <string>Matériaux</string>
+   </property>
+   <property name="iconText">
+    <string>  Matériaux</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="action_Terrains">
+   <property name="icon">
+    <iconset>
+     <normaloff>icons/document-share.png</normaloff>icons/document-share.png</iconset>
+   </property>
+   <property name="text">
+    <string>Terrains</string>
+   </property>
+   <property name="iconText">
+    <string>   Terrains et chargement</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="action_V_rifications">
+   <property name="checkable">
+    <bool>true</bool>
+   </property>
+   <property name="icon">
+    <iconset>
+     <normaloff>icons/blue-document-task.png</normaloff>icons/blue-document-task.png</iconset>
+   </property>
+   <property name="text">
+    <string>Vérifications</string>
+   </property>
+   <property name="iconText">
+    <string>   Vérifications</string>
+   </property>
+   <property name="toolTip">
+    <string>    Vérifications</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="action_Bilans">
+   <property name="icon">
+    <iconset>
+     <normaloff>icons/document-table.png</normaloff>icons/document-table.png</iconset>
+   </property>
+   <property name="text">
+    <string>Bilans</string>
+   </property>
+   <property name="iconText">
+    <string>   Bilans</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionNew">
+   <property name="text">
+    <string>New</string>
+   </property>
+   <property name="iconText">
+    <string>New</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionFerraillage">
+   <property name="icon">
+    <iconset>
+     <normaloff>images/icon-ferraillage.png</normaloff>images/icon-ferraillage.png</iconset>
+   </property>
+   <property name="text">
+    <string>Ferraillage</string>
+   </property>
+   <property name="iconText">
+    <string>   Ferraillage</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionSemelle">
+   <property name="icon">
+    <iconset>
+     <normaloff>images/icon-semelle-TPC.png</normaloff>images/icon-semelle-TPC.png</iconset>
+   </property>
+   <property name="text">
+    <string>Semelle</string>
+   </property>
+   <property name="iconText">
+    <string>   Semelle</string>
+   </property>
+   <property name="toolTip">
+    <string>Semelle</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionVoile">
+   <property name="icon">
+    <iconset>
+     <normaloff>images/icon-voile-T.png</normaloff>images/icon-voile-T.png</iconset>
+   </property>
+   <property name="text">
+    <string>Voile</string>
+   </property>
+   <property name="iconText">
+    <string>   Voile</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionContrefort">
+   <property name="icon">
+    <iconset>
+     <normaloff>images/icon-contrefort.png</normaloff>images/icon-contrefort.png</iconset>
+   </property>
+   <property name="text">
+    <string>Contrefort</string>
+   </property>
+   <property name="iconText">
+    <string>   Contrefort</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionParam_tres_sismiques">
+   <property name="icon">
+    <iconset>
+     <normaloff>icons/icone-seisme.png</normaloff>icons/icone-seisme.png</iconset>
+   </property>
+   <property name="text">
+    <string>Paramètres sismiques</string>
+   </property>
+   <property name="iconText">
+    <string>   Paramètres sismiques</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionParam_tres_tassement">
+   <property name="icon">
+    <iconset>
+     <normaloff>icons/document-text.png</normaloff>icons/document-text.png</iconset>
+   </property>
+   <property name="text">
+    <string>Paramètres tassement</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

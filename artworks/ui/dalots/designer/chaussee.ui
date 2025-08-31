@@ -1,0 +1,774 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>881</width>
+    <height>443</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QLabel" name="labelDessinCoupeOuvrage">
+   <property name="geometry">
+    <rect>
+     <x>30</x>
+     <y>30</y>
+     <width>441</width>
+     <height>131</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string/>
+   </property>
+   <property name="pixmap">
+    <pixmap>PyProjects/PyQT Apps/artworks/assets/svgs/chaussee.svg</pixmap>
+   </property>
+   <property name="scaledContents">
+    <bool>true</bool>
+   </property>
+  </widget>
+  <widget class="QGroupBox" name="groupBoxParametresChaussee">
+   <property name="geometry">
+    <rect>
+     <x>520</x>
+     <y>20</y>
+     <width>341</width>
+     <height>211</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>Paramètres</string>
+   </property>
+   <widget class="QLineEdit" name="inputHauteurRemblai">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>30</y>
+      <width>51</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="placeholderText">
+     <string>0.30</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelHauteurRemblai">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>30</y>
+      <width>181</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Hauteur remblai sur tablier (h)   (*)</string>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelLargeurTrottoirGauche">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>60</y>
+      <width>201</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Largeur Trottoir gauche (LTrg)   (*)</string>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="inputLargeurTrottoirGauche">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>60</y>
+      <width>51</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="placeholderText">
+     <string>1.50</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelUniteLargeurTrottDroit">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>90</y>
+      <width>31</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>m</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="inputLargeurTrottoirDroit">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>90</y>
+      <width>51</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="placeholderText">
+     <string>1.50</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelLargeurTrottoirDroit">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>90</y>
+      <width>221</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Largeur Trottoir droit (LTrd)   (*)</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelUniteHauteurRemblai">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>30</y>
+      <width>31</width>
+      <height>20</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>m</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelUniteLargeurTrottGauche">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>60</y>
+      <width>31</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>m</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelLargeurChaussee">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>180</y>
+      <width>201</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Largeur droite de la chaussée (Lc)  (*)</string>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelUniteLargeurChaussee">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>180</y>
+      <width>41</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>m</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="inputLargeurChaussee">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>180</y>
+      <width>51</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="placeholderText">
+     <string>7.00</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelUniteLargeurTerrePleinGauche">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>120</y>
+      <width>31</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>m</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelUniteLargeurTerrePleinDroit">
+    <property name="geometry">
+     <rect>
+      <x>290</x>
+      <y>150</y>
+      <width>31</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>m</string>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="inputLargeurTerrePleinGauche">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>120</y>
+      <width>51</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="placeholderText">
+     <string>1.50</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelLargeurTerrePleinGauche">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>120</y>
+      <width>201</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Largeur Terre plein gauche (LTpg)   (*)</string>
+    </property>
+    <property name="wordWrap">
+     <bool>true</bool>
+    </property>
+   </widget>
+   <widget class="QLineEdit" name="inputLargeurTerrePleinDroit">
+    <property name="geometry">
+     <rect>
+      <x>230</x>
+      <y>150</y>
+      <width>51</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string/>
+    </property>
+    <property name="placeholderText">
+     <string>1.50</string>
+    </property>
+   </widget>
+   <widget class="QLabel" name="labelLargeurTerrePleinDroit">
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>150</y>
+      <width>221</width>
+      <height>22</height>
+     </rect>
+    </property>
+    <property name="text">
+     <string>Largeur Terre plein droit (LTpd)   (*)</string>
+    </property>
+   </widget>
+  </widget>
+  <widget class="QGroupBox" name="groupBoxSuperStructures">
+   <property name="geometry">
+    <rect>
+     <x>20</x>
+     <y>250</y>
+     <width>851</width>
+     <height>131</height>
+    </rect>
+   </property>
+   <property name="title">
+    <string>Superstructures</string>
+   </property>
+   <widget class="QGroupBox" name="groupBoxCoteGauche">
+    <property name="enabled">
+     <bool>true</bool>
+    </property>
+    <property name="geometry">
+     <rect>
+      <x>10</x>
+      <y>20</y>
+      <width>291</width>
+      <height>101</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Côté gauche</string>
+    </property>
+    <widget class="QLabel" name="labelDispositifsTrottGauche">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>30</y>
+       <width>131</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Dispositifs de retenue</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="comboBoxDispositifsTrottGauche">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>30</y>
+       <width>151</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="currentIndex">
+      <number>2</number>
+     </property>
+     <item>
+      <property name="text">
+       <string>Aucun</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Garde-corps seul</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Garde-corps + Glissière</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Barrière (BN1, BN2, ...)</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Barrière + Glissière</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QLabel" name="labelBordureTrottGauche">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>131</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Bordure de trottoir</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="comboBoxBordureTrottGauche">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>60</y>
+       <width>101</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <item>
+      <property name="text">
+       <string>Aucun</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>T1</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>T2</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>T3</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>T4</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>CS1</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>CS2</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>CS3</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>CS4</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>CC1</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>A2</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>P1</string>
+      </property>
+     </item>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="groupBoxCoteDroit">
+    <property name="geometry">
+     <rect>
+      <x>550</x>
+      <y>20</y>
+      <width>291</width>
+      <height>101</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Côté droit</string>
+    </property>
+    <widget class="QLabel" name="labelDispositifsTrottDroit">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>30</y>
+       <width>131</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Dispositifs de retenue</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="comboBoxDispositifsTrottDroit">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>30</y>
+       <width>151</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="currentIndex">
+      <number>2</number>
+     </property>
+     <item>
+      <property name="text">
+       <string>Aucun</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Garde-corps seul</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Garde-corps + Glissière</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Barrière (BN1, BN2, ...)</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>Barrière + Glissière</string>
+      </property>
+     </item>
+    </widget>
+    <widget class="QLabel" name="labelBordureTrottDroit">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>131</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Bordure de trottoir</string>
+     </property>
+    </widget>
+    <widget class="QComboBox" name="comboBoxBordureTrottDroit">
+     <property name="geometry">
+      <rect>
+       <x>130</x>
+       <y>60</y>
+       <width>101</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <item>
+      <property name="text">
+       <string>Aucun</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>T1</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>T2</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>T3</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>T4</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>CS1</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>CS2</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>CS3</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>CS4</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>CC1</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>A2</string>
+      </property>
+     </item>
+     <item>
+      <property name="text">
+       <string>P1</string>
+      </property>
+     </item>
+    </widget>
+   </widget>
+   <widget class="QGroupBox" name="groupBoxChaussee">
+    <property name="geometry">
+     <rect>
+      <x>310</x>
+      <y>20</y>
+      <width>231</width>
+      <height>101</height>
+     </rect>
+    </property>
+    <property name="title">
+     <string>Chaussée</string>
+    </property>
+    <widget class="QLabel" name="labelEpEnrobe">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>30</y>
+       <width>111</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Epaisseur enrobé (*)</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelEpEtancheite">
+     <property name="geometry">
+      <rect>
+       <x>10</x>
+       <y>60</y>
+       <width>131</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>Epaisseur étanchéïté (*)</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="inputEpEtancheite">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>60</y>
+       <width>51</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>0.00</string>
+     </property>
+    </widget>
+    <widget class="QLineEdit" name="inputEpEnrobe">
+     <property name="geometry">
+      <rect>
+       <x>150</x>
+       <y>30</y>
+       <width>51</width>
+       <height>22</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string/>
+     </property>
+     <property name="placeholderText">
+      <string>0.20</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelUniteEpEnrobe">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>30</y>
+       <width>31</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>m</string>
+     </property>
+    </widget>
+    <widget class="QLabel" name="labelUniteEpEtancheite">
+     <property name="geometry">
+      <rect>
+       <x>210</x>
+       <y>60</y>
+       <width>31</width>
+       <height>20</height>
+      </rect>
+     </property>
+     <property name="text">
+      <string>m</string>
+     </property>
+    </widget>
+   </widget>
+  </widget>
+  <widget class="QWidget" name="horizontalLayoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>630</x>
+     <y>380</y>
+     <width>239</width>
+     <height>51</height>
+    </rect>
+   </property>
+   <layout class="QHBoxLayout" name="layoutBoutonsEnvoi">
+    <item>
+     <widget class="QPushButton" name="boutonPrecedent">
+      <property name="text">
+       <string>Précedent</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="boutonSuivant">
+      <property name="text">
+       <string>Suivant</string>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QPushButton" name="boutonTerminer">
+      <property name="enabled">
+       <bool>false</bool>
+      </property>
+      <property name="text">
+       <string>Terminer</string>
+      </property>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>80</x>
+     <y>170</y>
+     <width>341</width>
+     <height>41</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>11</pointsize>
+     <bold>true</bold>
+    </font>
+   </property>
+   <property name="text">
+    <string>Profil en travers de la chaussée au dessus du tablier</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+   <property name="wordWrap">
+    <bool>true</bool>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

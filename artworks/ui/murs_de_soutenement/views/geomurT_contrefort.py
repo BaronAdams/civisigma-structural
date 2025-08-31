@@ -1,0 +1,213 @@
+from PySide6.QtWidgets import QDialog, QMessageBox
+from PySide6.QtGui import QIcon
+from PySide6.QtCore import QSize, Qt
+import sys
+from pathlib import Path
+# current_dir = Path(__file__).parent
+# sys.path.append(str(current_dir.parent))
+from artworks.ui.murs_de_soutenement.generated.geomurT_contrefort import Ui_Dialog
+# sys.path.append(str(current_dir.parent.parent.parent))
+from artworks.utils.validators import float_validator
+
+class GeoMurTContrefort(QDialog):
+    def __init__(self, state, callback, is_new_project, manager):
+        super().__init__()
+        self.ui = Ui_Dialog()
+        self.ui.setupUi(self)
+        self.ui.boutonSuivant.setDefault(True)
+        
+        self.state = state
+        self.callback = callback
+        self.is_new_project = is_new_project
+        self.manager = manager
+        
+        self.set_dialog_title_and_icon()
+        self.init_from_state()
+        self.enable_disable_end_button()
+        self.init_validators()
+        self.connect_slots()
+    
+    def set_dialog_title_and_icon(self):
+        dialog_icon = QIcon()
+        dialog_icon.addFile("assets/pngs-icons/icon-géométrie-dalot.png", QSize(32,32), QIcon.Mode.Normal, QIcon.State.Off)
+        self.setWindowIcon(dialog_icon)
+        self.setWindowTitle("Géométrie Mur en T  avec contrefort")
+    
+    def init_from_state(self):
+        if self.state.data["Géométrie"].get("hauteur_mur"):
+            self.ui.inputHt.setText(str(self.state.data["Géométrie"].get("hauteur_mur")))
+        
+        if self.state.data["Géométrie"].get("largeur_semelle"):
+            self.ui.inputLs.setText(str(self.state.data["Géométrie"].get("largeur_semelle")))
+            
+        if self.state.data["Géométrie"].get("epaisseur_voile"):
+            self.ui.inputEo.setText(str(self.state.data["Géométrie"].get("epaisseur_voile")))
+            
+        if self.state.data["Géométrie"].get("epaisseur_semelle"):
+            self.ui.inputEs.setText(str(self.state.data["Géométrie"].get("epaisseur_semelle")))
+            
+        if self.state.data["Géométrie"].get("epaisseur_contrefort"):
+            self.ui.inputEc.setText(str(self.state.data["Géométrie"].get("epaisseur_contrefort")))
+            
+        if self.state.data["Géométrie"].get("distance_axe_contrefort"):
+            self.ui.inputDc.setText(str(self.state.data["Géométrie"].get("distance_axe_contrefort")))
+            
+        if self.state.data["Géométrie"].get("largeur_patin"):
+            self.ui.inputLp.setText(str(self.state.data["Géométrie"].get("largeur_patin")))
+            
+        if self.state.data["Géométrie"].get("largeur_talon"):
+            self.ui.inputLt.setText(str(self.state.data["Géométrie"].get("largeur_talon")))
+           
+        if self.state.data["Géométrie"].get("longueur_mur"):
+            self.ui.inputL.setText(str(self.state.data["Géométrie"].get("longueur_mur")))
+        
+
+    def init_validators(self):
+        self.ui.inputEo.setValidator(float_validator)
+        self.ui.inputEs.setValidator(float_validator)
+        self.ui.inputHt.setValidator(float_validator)
+        self.ui.inputLp.setValidator(float_validator)
+        self.ui.inputLs.setValidator(float_validator)
+        self.ui.inputLt.setValidator(float_validator)
+        self.ui.inputL.setValidator(float_validator)
+        
+    def connect_slots(self):
+        self.ui.checkBoxPredimensionnement.checkStateChanged.connect(self.predimensionner)
+        self.ui.boutonSuivant.clicked.connect(self.validate)
+        self.ui.boutonTerminer.clicked.connect(self.end_validate)
+        self.ui.boutonPrecedent.clicked.connect(self.go_previous)
+        self.ui.radioButtonMurL.toggled.connect(self.on_radio_selected)
+        self.ui.radioButtonMurPoids.toggled.connect(self.on_radio_selected)
+        self.ui.radioButtonMurT.toggled.connect(self.on_radio_selected)
+        self.ui.radioButtonMurT_Contrefort.toggled.connect(self.on_radio_selected)
+        self.ui.inputLp.textChanged.connect(self.calc_talon)
+        self.ui.inputLs.textChanged.connect(self.calc_talon)
+        self.ui.inputEo.textChanged.connect(self.calc_talon)
+            
+    def calc_talon(self):
+        if self.ui.inputLp.text() and self.ui.inputLs.text() and self.ui.inputEo.text() :
+            Lp = float(self.ui.inputLp.text())
+            Ls = float(self.ui.inputLs.text())
+            Eo = float(self.ui.inputEo.text())
+            Lt = round(Ls - Lp - Eo,2)
+            self.ui.inputLt.setText(str(Lt))
+        
+    def predimensionner(self,state):
+        if state == Qt.CheckState.Checked:
+            if not self.ui.inputHt.text() or float(self.ui.inputHt.text()) == 0.0:
+                QMessageBox.warning(self, "Informations manquantes", "Veuillez préciser la hauteur totale du mur")
+                self.ui.checkBoxPredimensionnement.setCheckState(Qt.CheckState.Unchecked)
+                return
+            
+            else:
+                self.ui.inputLs.setReadOnly(True)
+                self.ui.inputLs.setStyleSheet(u"background: #d0d0d0;")
+                self.ui.inputLp.setReadOnly(True)
+                self.ui.inputLp.setStyleSheet(u"background: #d0d0d0;")
+                self.ui.inputEo.setReadOnly(True)
+                self.ui.inputEo.setStyleSheet(u"background: #d0d0d0;")
+                self.ui.inputEs.setReadOnly(True)
+                self.ui.inputEs.setStyleSheet(u"background: #d0d0d0;")
+
+                
+                Ht = float(self.ui.inputHt.text())
+                Eo = max(round(Ht/24, 2), 0.3)
+                Es = max(round(Ht/10, 2), 0.3)
+                Lp = round(Ht/10,2)
+                Ls = round(0.6 * Ht, 2)
+                Lt = round(Ls - Lp - Eo,2)
+                
+                self.ui.inputEo.setText(str(Eo))
+                self.ui.inputEs.setText(str(Es))
+                self.ui.inputLp.setText(str(Lp))
+                self.ui.inputLt.setText(str(Lt))
+                self.ui.inputLs.setText(str(Ls))
+                self.ui.inputEs.setText(str(Es))
+
+        elif state == Qt.CheckState.Unchecked:
+            self.ui.inputLs.setReadOnly(False)
+            self.ui.inputLs.setStyleSheet(u"background: #fffff;")
+            self.ui.inputLp.setReadOnly(False)
+            self.ui.inputLp.setStyleSheet(u"background: #fffff;")
+            self.ui.inputEo.setReadOnly(False)
+            self.ui.inputEo.setStyleSheet(u"background: #fffff;")
+            self.ui.inputEs.setReadOnly(False)
+            self.ui.inputEs.setStyleSheet(u"background: #fffff;")
+            
+    def results(self):
+        return {
+            "type_mur":"Mur en T  avec contrefort",
+            "hauteur_mur":float(self.ui.inputHt.text()) if self.ui.inputHt.text() else 0,
+            "largeur_semelle":float(self.ui.inputLs.text()) if self.ui.inputLs.text() else 0,
+            "epaisseur_voile":float(self.ui.inputEo.text()) if self.ui.inputEo.text() else 0,
+            "epaisseur_semelle": float(self.ui.inputEs.text()) if self.ui.inputEs.text() else 0,
+            "epaisseur_contrefort": float(self.ui.inputEc.text()) if self.ui.inputEc.text() else 0,
+            "distance_axe_contrefort": float(self.ui.inputDc.text()) if self.ui.inputDc.text() else 0,
+            "largeur_patin": float(self.ui.inputLp.text()) if self.ui.inputLp.text() else 0,
+            "largeur_talon": float(self.ui.inputLt.text()) if self.ui.inputLt.text() else 0,
+            "longueur_mur": float(self.ui.inputL.text())  if self.ui.inputL.text() else 0,
+        }
+            
+    def validate(self):
+        if not self.ui.inputHt.text() or not self.ui.inputLs.text() or not self.ui.inputL.text() or not self.ui.inputEo.text() or not self.ui.inputLp.text() or not self.ui.inputEs.text() or not self.ui.inputEc.text() or not self.ui.inputDc.text() :
+            QMessageBox.warning(self, "Informations manquantes", "Veuillez remplir tous les champs obligatoires(*)")
+            return
+        
+        if float(self.ui.inputHt.text()) == 0.0 or float(self.ui.inputLs.text()) == 0.0 or float(self.ui.inputL.text()) == 0.0 or float(self.ui.inputEo.text()) == 0.0 or float(self.ui.inputLp.text()) == 0.0 or float(self.ui.inputEs.text()) == 0.0 or float(self.ui.inputEc.text()) == 0.0 or float(self.ui.inputDc.text()) == 0.0 :
+            QMessageBox.warning(self, "Erreur d'assignation", "Aucune des valeurs des champs ne doit être nulle! Veuillez donner des valeurs non nulles aux champs dont vous avez mis une valeur nulle")
+            return
+        
+        self.state.update("Géométrie",self.results())
+        self.accept()
+        self.manager.next()
+
+    def end_validate(self):
+        if not self.ui.inputHt.text() or not self.ui.inputLs.text() or not self.ui.inputL.text() or not self.ui.inputEo.text() or not self.ui.inputLp.text() or not self.ui.inputEs.text() or not self.ui.inputEc.text() or not self.ui.inputDc.text() :
+            QMessageBox.warning(self, "Informations manquantes", "Veuillez remplir tous les champs obligatoires(*)")
+            return
+        
+        if float(self.ui.inputHt.text()) == 0.0 or float(self.ui.inputLs.text()) == 0.0 or float(self.ui.inputL.text()) == 0.0 or float(self.ui.inputEo.text()) == 0.0 or float(self.ui.inputLp.text()) == 0.0 or float(self.ui.inputEs.text()) == 0.0 or float(self.ui.inputEc.text()) == 0.0 or float(self.ui.inputDc.text()) == 0.0 :
+            QMessageBox.warning(self, "Erreur d'assignation", "Aucune des valeurs des champs ne doit être nulle! Veuillez donner des valeurs non nulles aux champs dont vous avez mis une valeur nulle")
+            return
+        
+        self.state.update("Géométrie",self.results())
+        self.accept()
+
+    def go_previous(self):
+        self.state.update("Géométrie",self.results())
+        self.accept()
+        self.manager.previous()
+    
+    def closeEvent(self,event):
+        if not self.ui.inputHt.text() or not self.ui.inputLs.text() or not self.ui.inputL.text() or not self.ui.inputEo.text() or not self.ui.inputLp.text() or not self.ui.inputEs.text() or not self.ui.inputEc.text() or not self.ui.inputDc.text() :
+            QMessageBox.warning(self, "Informations manquantes", "Veuillez remplir tous les champs obligatoires(*)")
+            event.ignore()
+            return
+        
+        if float(self.ui.inputHt.text()) == 0.0 or float(self.ui.inputLs.text()) == 0.0 or float(self.ui.inputL.text()) == 0.0 or float(self.ui.inputEo.text()) == 0.0 or float(self.ui.inputLp.text()) == 0.0 or float(self.ui.inputEs.text()) == 0.0 or float(self.ui.inputEc.text()) == 0.0 or float(self.ui.inputDc.text()) == 0.0 :
+            QMessageBox.warning(self, "Erreur d'assignation", "Aucune des valeurs des champs ne doit être nulle! Veuillez donner des valeurs non nulles aux champs dont vous avez mis une valeur nulle")
+            event.ignore()
+            return
+
+        self.state.update("Géométrie",self.results())
+        if self.is_new_project:
+            self.accept()
+            self.manager.next()
+        else:
+            event.accept()
+        
+    def on_radio_selected(self):
+        radio = self.sender()
+        if radio.isChecked():
+            self.accept()
+            self.callback(radio.text())
+    
+    def enable_disable_end_button(self):
+        if self.is_new_project:
+            self.ui.boutonTerminer.setEnabled(False)
+        else:
+            self.ui.boutonTerminer.setEnabled(True)
+            self.ui.boutonTerminer.setDefault(True)
+        
+
+    

@@ -1,0 +1,1075 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>858</width>
+    <height>713</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="toolTip">
+   <string>Poteau en béton armé</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <widget class="QWidget" name="horizontalLayoutWidget">
+    <property name="geometry">
+     <rect>
+      <x>0</x>
+      <y>0</y>
+      <width>920</width>
+      <height>751</height>
+     </rect>
+    </property>
+    <layout class="QHBoxLayout" name="horizontalLayout">
+     <property name="spacing">
+      <number>0</number>
+     </property>
+     <item>
+      <widget class="QWidget" name="widget" native="true">
+       <property name="minimumSize">
+        <size>
+         <width>191</width>
+         <height>0</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>193</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <property name="layoutDirection">
+        <enum>Qt::LayoutDirection::LeftToRight</enum>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">background-color: rgb(186, 186, 186);
+
+</string>
+       </property>
+       <widget class="QWidget" name="verticalLayoutWidget">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>130</y>
+          <width>167</width>
+          <height>230</height>
+         </rect>
+        </property>
+        <layout class="QVBoxLayout" name="verticalLayout">
+         <property name="spacing">
+          <number>0</number>
+         </property>
+         <item>
+          <widget class="QPushButton" name="pushButton_2">
+           <property name="font">
+            <font>
+             <family>Trebuchet MS</family>
+             <pointsize>12</pointsize>
+            </font>
+           </property>
+           <property name="toolTip">
+            <string>Nouveau Projet</string>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton{ text-align:left; padding:07px; border:none; }
+QPushButton::checked{ background-color: rgb(255, 255, 255); }
+QPushButton:hover{background-color:  rgba(208, 208, 208, 255);}
+
+
+
+</string>
+           </property>
+           <property name="text">
+            <string>   Nouveau</string>
+           </property>
+           <property name="icon">
+            <iconset>
+             <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/téléchargement__1_-removebg-preview.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/téléchargement__1_-removebg-preview.png</iconset>
+           </property>
+           <property name="iconSize">
+            <size>
+             <width>28</width>
+             <height>28</height>
+            </size>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+           <property name="checked">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="pushButton_3">
+           <property name="font">
+            <font>
+             <pointsize>12</pointsize>
+            </font>
+           </property>
+           <property name="toolTip">
+            <string>Ouvrir un ancien projet</string>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton{ text-align:left; padding:07px; border:none; }
+QPushButton::checked{ background-color: rgb(255, 255, 255); }
+QPushButton:hover{background-color:  rgba(208, 208, 208, 255);}
+</string>
+           </property>
+           <property name="text">
+            <string>   Ouvrir</string>
+           </property>
+           <property name="icon">
+            <iconset>
+             <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/images__2_-removebg-preview.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/images__2_-removebg-preview.png</iconset>
+           </property>
+           <property name="iconSize">
+            <size>
+             <width>28</width>
+             <height>28</height>
+            </size>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="pushButton">
+           <property name="font">
+            <font>
+             <pointsize>12</pointsize>
+            </font>
+           </property>
+           <property name="toolTip">
+            <string>Projets récemment ouverts</string>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">QPushButton{ text-align:left; padding:07px; border:none; }
+QPushButton::checked{ background-color: rgb(255, 255, 255); }
+QPushButton:hover{background-color:  rgba(208, 208, 208, 255);}
+</string>
+           </property>
+           <property name="text">
+            <string>   Projets récents</string>
+           </property>
+           <property name="icon">
+            <iconset>
+             <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/téléchargement__4_-removebg-preview.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/téléchargement__4_-removebg-preview.png</iconset>
+           </property>
+           <property name="iconSize">
+            <size>
+             <width>28</width>
+             <height>28</height>
+            </size>
+           </property>
+           <property name="checkable">
+            <bool>true</bool>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+       <widget class="QLabel" name="label_3">
+        <property name="geometry">
+         <rect>
+          <x>10</x>
+          <y>20</y>
+          <width>161</width>
+          <height>51</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>PyProjects/PyQT Apps/artworks/assets/svgs/logo.svg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+      </widget>
+     </item>
+     <item>
+      <widget class="QWidget" name="widget_2" native="true">
+       <property name="minimumSize">
+        <size>
+         <width>721</width>
+         <height>0</height>
+        </size>
+       </property>
+       <property name="maximumSize">
+        <size>
+         <width>721</width>
+         <height>16777215</height>
+        </size>
+       </property>
+       <property name="styleSheet">
+        <string notr="true">QWidget{
+    background-image: url(&quot;Dreamstime images/building-several-construction.jpg&quot;);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+	background-color: rgb(255, 255, 255);
+}</string>
+       </property>
+       <widget class="QPushButton" name="boutonDallePleine">
+        <property name="geometry">
+         <rect>
+          <x>340</x>
+          <y>190</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Dalle pleine   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-slab.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-slab.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonPorteAFaux">
+        <property name="geometry">
+         <rect>
+          <x>500</x>
+          <y>260</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Porte à faux                            </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-column.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-column.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>140</y>
+          <width>611</width>
+          <height>33</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Century Gothic</family>
+          <pointsize>13</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(186, 186, 186);</string>
+        </property>
+        <property name="text">
+         <string>  ELEMENTS DE STRUCTURE EN BETON ARME</string>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_18">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>330</y>
+          <width>621</width>
+          <height>33</height>
+         </rect>
+        </property>
+        <property name="font">
+         <font>
+          <family>Century Gothic</family>
+          <pointsize>13</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">background-color: rgb(186, 186, 186);</string>
+        </property>
+        <property name="text">
+         <string>  OUVRAGES D'ART EN BETON ARME</string>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonPoteau">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>190</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Poteau   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-column.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-column.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_6">
+        <property name="geometry">
+         <rect>
+          <x>430</x>
+          <y>0</y>
+          <width>111</width>
+          <height>111</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>PyProjects/PyQT Apps/artworks/assets/images (4).jpeg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonVoiles">
+        <property name="geometry">
+         <rect>
+          <x>180</x>
+          <y>260</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Voiles   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-concrete-wall.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-concrete-wall.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonsSemelles">
+        <property name="geometry">
+         <rect>
+          <x>340</x>
+          <y>260</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Semelles   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-foundation.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-foundation.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_5">
+        <property name="geometry">
+         <rect>
+          <x>280</x>
+          <y>0</y>
+          <width>151</width>
+          <height>111</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>PyProjects/PyQT Apps/artworks/assets/images (1).jpeg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonPoutre">
+        <property name="geometry">
+         <rect>
+          <x>180</x>
+          <y>190</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Poutre   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-beam.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-beam.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>false</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonEscaliers">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>260</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Escaliers   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-starcaises.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-starcaises.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_2">
+        <property name="geometry">
+         <rect>
+          <x>-20</x>
+          <y>0</y>
+          <width>181</width>
+          <height>111</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>PyProjects/PyQT Apps/artworks/assets/building-several-construction.jpg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_19">
+        <property name="geometry">
+         <rect>
+          <x>156</x>
+          <y>0</y>
+          <width>131</width>
+          <height>111</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>PyProjects/PyQT Apps/artworks/assets/téléchargement (3).jpeg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_4">
+        <property name="geometry">
+         <rect>
+          <x>540</x>
+          <y>0</y>
+          <width>121</width>
+          <height>111</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>PyProjects/PyQT Apps/artworks/assets/silobau-getreidesilo-wolfsystem-3__ResizedImageWzcwOCw0NjJd.jpg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonCaniveaux">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>380</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Caniveaux   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-caniveaux.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-caniveaux.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonDalots">
+        <property name="geometry">
+         <rect>
+          <x>180</x>
+          <y>380</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Dalots   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-dalot.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-dalot.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonBuses">
+        <property name="geometry">
+         <rect>
+          <x>340</x>
+          <y>380</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Buses   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-buse.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-buse.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_7">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>590</y>
+          <width>131</width>
+          <height>101</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>PyProjects/PyQT Apps/artworks/assets/téléchargement (5).jpeg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_8">
+        <property name="geometry">
+         <rect>
+          <x>130</x>
+          <y>590</y>
+          <width>531</width>
+          <height>101</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p align=&quot;justify&quot;&gt;&lt;span style=&quot; font-weight:700;&quot;&gt;Sélectionnez un projet pour voir sa description dans la section ci après , et veuillez remplir les informations (nom du projet, votre description au projet ) dans la boite de dialogue qui apparaitra après avoir cliqué sur un nouveau projet&lt;/span&gt;&lt;/p&gt;&lt;p align=&quot;justify&quot;&gt;&lt;br/&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+        </property>
+        <property name="textFormat">
+         <enum>Qt::TextFormat::MarkdownText</enum>
+        </property>
+        <property name="alignment">
+         <set>Qt::AlignmentFlag::AlignLeading|Qt::AlignmentFlag::AlignLeft|Qt::AlignmentFlag::AlignTop</set>
+        </property>
+        <property name="wordWrap">
+         <bool>true</bool>
+        </property>
+        <property name="margin">
+         <number>12</number>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonReservoirs">
+        <property name="geometry">
+         <rect>
+          <x>20</x>
+          <y>450</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Reservoirs   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-reservoirpng.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-reservoirpng.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QPushButton" name="boutonSilos">
+        <property name="geometry">
+         <rect>
+          <x>180</x>
+          <y>450</y>
+          <width>130</width>
+          <height>41</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string>   Silos   </string>
+        </property>
+        <property name="icon">
+         <iconset>
+          <normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-silos.png</normaloff>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-silos.png</iconset>
+        </property>
+        <property name="iconSize">
+         <size>
+          <width>41</width>
+          <height>41</height>
+         </size>
+        </property>
+        <property name="checkable">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QWidget" name="boutonPlancherCorpsCreux" native="true">
+        <property name="geometry">
+         <rect>
+          <x>500</x>
+          <y>190</y>
+          <width>132</width>
+          <height>43</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QWidget:hover{background-color:#d0d0d0;}</string>
+        </property>
+        <widget class="QWidget" name="horizontalLayoutWidget_2">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>132</width>
+           <height>43</height>
+          </rect>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayout_2">
+          <property name="spacing">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="label_9">
+            <property name="minimumSize">
+             <size>
+              <width>41</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>41</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="pixmap">
+             <pixmap>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-slab-creux.png</pixmap>
+            </property>
+            <property name="scaledContents">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="label_10">
+            <property name="minimumSize">
+             <size>
+              <width>89</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>89</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="text">
+             <string> Plancher à corps creux</string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignCenter</set>
+            </property>
+            <property name="wordWrap">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+       <widget class="QWidget" name="boutonMursDeSoutenement" native="true">
+        <property name="geometry">
+         <rect>
+          <x>500</x>
+          <y>380</y>
+          <width>132</width>
+          <height>43</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string notr="true">QWidget:hover{background-color:#d0d0d0;}</string>
+        </property>
+        <widget class="QWidget" name="horizontalLayoutWidget_3">
+         <property name="geometry">
+          <rect>
+           <x>0</x>
+           <y>0</y>
+           <width>132</width>
+           <height>43</height>
+          </rect>
+         </property>
+         <layout class="QHBoxLayout" name="horizontalLayout_3">
+          <property name="spacing">
+           <number>0</number>
+          </property>
+          <item>
+           <widget class="QLabel" name="label_11">
+            <property name="minimumSize">
+             <size>
+              <width>41</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>41</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="pixmap">
+             <pixmap>PyProjects/PyQT Apps/artworks/assets/pngs-icons/homeicon-mur-soutènement.png</pixmap>
+            </property>
+            <property name="scaledContents">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLabel" name="label_12">
+            <property name="minimumSize">
+             <size>
+              <width>89</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="maximumSize">
+             <size>
+              <width>89</width>
+              <height>41</height>
+             </size>
+            </property>
+            <property name="text">
+             <string>Murs de soutènement   </string>
+            </property>
+            <property name="alignment">
+             <set>Qt::AlignmentFlag::AlignCenter</set>
+            </property>
+            <property name="wordWrap">
+             <bool>true</bool>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </widget>
+       </widget>
+       <widget class="QLabel" name="label_13">
+        <property name="geometry">
+         <rect>
+          <x>0</x>
+          <y>270</y>
+          <width>671</width>
+          <height>351</height>
+         </rect>
+        </property>
+        <property name="styleSheet">
+         <string>QPushButton{border:none;text-align:left;}
+QPushButton:hover{background:#d0d0d0; cursor:pointer;}
+</string>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>PyProjects/PyQT Apps/artworks/assets/istockphoto-1701820451-612x612.jpg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_14">
+        <property name="geometry">
+         <rect>
+          <x>-220</x>
+          <y>-20</y>
+          <width>591</width>
+          <height>251</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>PyProjects/PyQT Apps/artworks/assets/svgs/background.svg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <widget class="QLabel" name="label_15">
+        <property name="geometry">
+         <rect>
+          <x>-110</x>
+          <y>0</y>
+          <width>351</width>
+          <height>391</height>
+         </rect>
+        </property>
+        <property name="text">
+         <string/>
+        </property>
+        <property name="pixmap">
+         <pixmap>PyProjects/PyQT Apps/artworks/assets/svgs/background.svg</pixmap>
+        </property>
+        <property name="scaledContents">
+         <bool>true</bool>
+        </property>
+       </widget>
+       <zorder>label_14</zorder>
+       <zorder>label_13</zorder>
+       <zorder>label_7</zorder>
+       <zorder>label_8</zorder>
+       <zorder>label_15</zorder>
+       <zorder>label_19</zorder>
+       <zorder>boutonPoteau</zorder>
+       <zorder>label_2</zorder>
+       <zorder>boutonsSemelles</zorder>
+       <zorder>boutonDallePleine</zorder>
+       <zorder>label_5</zorder>
+       <zorder>boutonPoutre</zorder>
+       <zorder>boutonVoiles</zorder>
+       <zorder>boutonPlancherCorpsCreux</zorder>
+       <zorder>boutonEscaliers</zorder>
+       <zorder>boutonPorteAFaux</zorder>
+       <zorder>label</zorder>
+       <zorder>label_6</zorder>
+       <zorder>label_4</zorder>
+       <zorder>boutonReservoirs</zorder>
+       <zorder>boutonBuses</zorder>
+       <zorder>boutonSilos</zorder>
+       <zorder>label_18</zorder>
+       <zorder>boutonMursDeSoutenement</zorder>
+       <zorder>boutonCaniveaux</zorder>
+       <zorder>boutonDalots</zorder>
+      </widget>
+     </item>
+    </layout>
+   </widget>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>858</width>
+     <height>22</height>
+    </rect>
+   </property>
+  </widget>
+  <action name="actionNouveau">
+   <property name="icon">
+    <iconset theme="document-new"/>
+   </property>
+   <property name="text">
+    <string>Nouveau</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionOuvrir">
+   <property name="icon">
+    <iconset theme="document-open"/>
+   </property>
+   <property name="text">
+    <string>Ouvrir</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+  <action name="actionProjets_r_cents">
+   <property name="icon">
+    <iconset theme="document-open-recent"/>
+   </property>
+   <property name="text">
+    <string>Projets récents</string>
+   </property>
+   <property name="menuRole">
+    <enum>QAction::MenuRole::NoRole</enum>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

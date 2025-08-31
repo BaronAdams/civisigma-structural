@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>574</width>
+    <height>407</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <widget class="QTableWidget" name="tableWidget">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>40</y>
+     <width>561</width>
+     <height>321</height>
+    </rect>
+   </property>
+   <property name="minimumSize">
+    <size>
+     <width>561</width>
+     <height>0</height>
+    </size>
+   </property>
+   <property name="maximumSize">
+    <size>
+     <width>561</width>
+     <height>16777215</height>
+    </size>
+   </property>
+   <row>
+    <property name="text">
+     <string>Poids du voile Wvoile</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Charge hydraulique</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Poids du talon Wtalon</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>poids du patin Wpatin</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>poids du sol sur talon Wsolt</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>poids du sol sur patin Wsolp</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Poussée horizontale</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Poussée verticale</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Butée horizontale</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Surcharge d'exploitations</string>
+    </property>
+   </row>
+   <row>
+    <property name="text">
+     <string>Surcharge permanentes</string>
+    </property>
+   </row>
+   <column>
+    <property name="text">
+     <string>Effort verticale(KN/ml)=</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Effort horizontale(KN/ml)</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Bras de levier par rapport au point O (m)</string>
+    </property>
+   </column>
+   <column>
+    <property name="text">
+     <string>Moment au point O (KN.m/ml)</string>
+    </property>
+   </column>
+  </widget>
+  <widget class="QLabel" name="label">
+   <property name="geometry">
+    <rect>
+     <x>80</x>
+     <y>5</y>
+     <width>361</width>
+     <height>31</height>
+    </rect>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>14</pointsize>
+    </font>
+   </property>
+   <property name="styleSheet">
+    <string notr="true">background-color: rgb(0, 255, 0);</string>
+   </property>
+   <property name="text">
+    <string>Actions prises en compte dans le projet</string>
+   </property>
+   <property name="alignment">
+    <set>Qt::AlignmentFlag::AlignCenter</set>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton">
+   <property name="geometry">
+    <rect>
+     <x>330</x>
+     <y>370</y>
+     <width>75</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Précédent</string>
+   </property>
+  </widget>
+  <widget class="QPushButton" name="pushButton_2">
+   <property name="geometry">
+    <rect>
+     <x>460</x>
+     <y>370</y>
+     <width>75</width>
+     <height>24</height>
+    </rect>
+   </property>
+   <property name="text">
+    <string>Suivant</string>
+   </property>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
